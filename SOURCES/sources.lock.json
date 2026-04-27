@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "XML-XPath-1.48.tar.gz",
+      "gost12": "00cb9fb3ded798e82af08da1c5db121c08290ff6c49e73db50e60a5d76cdd647",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "XML-XPath-1.48.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/M/MA/MANWAR/XML-XPath-1.48.tar.gz",
+      "sha256": "7bc75be36b239e5b2e700a9570d2b53b43093d467f2abe6a743f9ff9093790cd",
+      "size": 56854,
+      "token": "https://cpan.metacpan.org/authors/id/M/MA/MANWAR/XML-XPath-1.48.tar.gz",
+      "wanted": "XML-XPath-1.48.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-XML-XPath",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.48-1",
+    "name": "perl-XML-XPath",
+    "release": "1",
+    "version": "1.48"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-XML-XPath.spec",
+    "gost12": "76182772987ab11a1af284cbfc08e317e5c9f04b40b2516f3ac34525a4b78f8c",
+    "preprocessed_sha256": "f3104fbcd3ecdd058fa382224f5ddc8dc0c4c9530d5942780af5713c474eab77",
+    "sha256": "c7afab6d423e02eb3d28964458a172a1507bcd10e4d2098f65fba71669b2a2b5"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/XML-XPath"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0 AND (GPL-1.0-or-later OR Artistic-1.0-Perl)"
+          }
+        }
+      ],
+      "name": "perl-XML-XPath",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-XML-XPath"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.48-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c7afab6d423e02eb3d28964458a172a1507bcd10e4d2098f65fba71669b2a2b5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ac69c12a15ad838d9c2d64f1aa530a9493e73e2ffd17bdd884bea169e85e8ebe"
+        }
+      ],
+      "purl": "pkg:rpm/perl-XML-XPath@1.48-1",
+      "type": "library",
+      "version": "1.48-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7bc75be36b239e5b2e700a9570d2b53b43093d467f2abe6a743f9ff9093790cd"
+        }
+      ],
+      "name": "XML-XPath-1.48.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/M/MA/MANWAR/XML-XPath-1.48.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "XML-XPath-1.48.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/XML-XPath"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0 AND (GPL-1.0-or-later OR Artistic-1.0-Perl)"
+          }
+        }
+      ],
+      "name": "perl-XML-XPath",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-XML-XPath"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.48-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c7afab6d423e02eb3d28964458a172a1507bcd10e4d2098f65fba71669b2a2b5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ac69c12a15ad838d9c2d64f1aa530a9493e73e2ffd17bdd884bea169e85e8ebe"
+        }
+      ],
+      "purl": "pkg:rpm/perl-XML-XPath@1.48-1",
+      "type": "library",
+      "version": "1.48-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-xml-xpath:perl-xml-xpath:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Path::Tiny) >= 0.076",
+      "perl(Test)",
+      "perl(Test::More)",
+      "perl(XML::Parser) >= 2.23"
+    ],
+    "Requires": [
+      "perl(Test::Harness)",
+      "perl(XML::Parser) >= 2.23",
+      "perl-XML-XPath = 1.48-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-XML-XPath@1.48-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ac69c12a15ad838d9c2d64f1aa530a9493e73e2ffd17bdd884bea169e85e8ebe",
+  "metadata_format": 2,
+  "package_dir": "perl-XML-XPath",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-XML-XPath.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "XML-XPath-1.48.tar.gz",
+        "gost12": "00cb9fb3ded798e82af08da1c5db121c08290ff6c49e73db50e60a5d76cdd647",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "XML-XPath-1.48.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/M/MA/MANWAR/XML-XPath-1.48.tar.gz",
+        "sha256": "7bc75be36b239e5b2e700a9570d2b53b43093d467f2abe6a743f9ff9093790cd",
+        "size": 56854,
+        "token": "https://cpan.metacpan.org/authors/id/M/MA/MANWAR/XML-XPath-1.48.tar.gz",
+        "wanted": "XML-XPath-1.48.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.48-1",
+    "gost12": "76182772987ab11a1af284cbfc08e317e5c9f04b40b2516f3ac34525a4b78f8c",
+    "license": "Artistic-2.0 AND (GPL-1.0-or-later OR Artistic-1.0-Perl)",
+    "name_tag": "perl-XML-XPath",
+    "preprocessed_sha256": "f3104fbcd3ecdd058fa382224f5ddc8dc0c4c9530d5942780af5713c474eab77",
+    "release": "1",
+    "sha256": "c7afab6d423e02eb3d28964458a172a1507bcd10e4d2098f65fba71669b2a2b5",
+    "summary": "XPath parser and evaluator for Perl",
+    "url": "https://metacpan.org/release/XML-XPath",
+    "version": "1.48"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
